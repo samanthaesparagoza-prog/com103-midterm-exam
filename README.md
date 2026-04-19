@@ -1,0 +1,1 @@
+This program is a simple tracker for Mobile Legends: Bang Bang where you input your IGN, rank, and match stats (kills, deaths, assists, win or loss), then it calculates your KDA, gives a short tag for each match, and shows a summary of your results. You can run it by pasting the code in a Python file and executing it in Visual Studio Code or any Python app.
