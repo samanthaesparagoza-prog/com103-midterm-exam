@@ -68,3 +68,22 @@ total = len(matches)
 win_rate = int((wins / total) * 100) if total > 0 else 0
 
 best_match = max(matches, key=lambda x: x["kda"]) if matches else None
+
+print("\n=========================================")
+print("           MATCH LOG SUMMARY")
+print("=========================================")
+print(f"IGN  : {ign}")
+print(f"Rank : {rank}\n")
+
+for m in matches:
+    print(f"[{m['match_no']}] {m['hero']} | KDA: {m['kda']:.2f} | {m['result']} | {m['tag']}")
+
+print("\n-----------------------------------------")
+print(f"Record   : {wins}W - {losses}L")
+print(f"Win Rate : {win_rate}%")
+
+if best_match:
+    print(f"Best Match: [{best_match['match_no']}] {best_match['hero']} "
+          f"with KDA {best_match['kda']:.2f}")
+
+print("=========================================")
